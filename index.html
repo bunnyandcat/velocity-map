@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>InSAR Velocity Map</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet-control-geocoder/dist/Control.Geocoder.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark">V</div>
+      <div>
+        <div class="brand-title">InSAR Velocity Map</div>
+        <div class="brand-subtitle">Final clean display · velocity map</div>
+      </div>
+    </div>
+    <nav class="nav-links">
+      <a href="#" id="home-link">Home</a>
+      <a href="#" id="feature-link">Feature</a>
+      <a href="https://zrx0813.github.io/MB-NetV3/" target="_blank" rel="noreferrer">Reference</a>
+    </nav>
+  </header>
+
+  <main id="map"></main>
+
+  <section class="info-card" id="info-card">
+    <div class="card-header">
+      <span class="eyebrow">Velocity Layer</span>
+      <button class="close-btn" id="close-info" title="隐藏说明">×</button>
+    </div>
+    <h1>InSAR 形变速率图</h1>
+    <p>
+      该页面展示 InSAR 形变速率结果。速率图已按地理坐标叠加到网页底图上，可用于查看区域形变分布与异常区位置。
+    </p>
+    <div class="meta-grid">
+      <div><span>CRS</span><strong id="crs">--</strong></div>
+      <div><span>Size</span><strong id="size">--</strong></div>
+      <div><span>Velocity Range</span><strong id="range">--</strong></div>
+      <div><span>Tiles</span><strong id="tiles">--</strong></div>
+    </div>
+    <div class="control-row">
+      <label for="opacity">图层透明度</label>
+      <input id="opacity" type="range" min="0" max="100" value="100" />
+      <span id="opacity-value">100%</span>
+    </div>
+    <div class="tip">
+      可通过透明度调节在速率图与底图之间进行对比查看。
+    </div>
+  </section>
+
+  <section class="legend-card">
+    <div class="legend-title">Velocity (m/y)</div>
+    <img src="assets/legend_qgis_qml_greenmid.png" class="legend-img" alt="velocity legend" />
+    <div class="legend-labels">
+      <span id="vmin">min</span>
+      <span>0</span>
+      <span id="vmax">max</span>
+    </div>
+    <div class="legend-note">绿色表示主体稳定区域，蓝紫色与橙红色表示相对异常的形变速率区域，单位为 m/y。</div>
+  </section>
+
+  <div class="coord-box" id="coord-box">Lon: --, Lat: --</div>
+  <button class="floating-btn" id="show-info">Feature</button>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/leaflet-control-geocoder/dist/Control.Geocoder.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

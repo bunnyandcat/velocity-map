@@ -1,0 +1,73 @@
+{
+  "title": "InSAR Velocity Map",
+  "source_tif": "velocity.tif",
+  "source_qml": "111.qml",
+  "crs": "EPSG:32649",
+  "width": 7191,
+  "height": 5931,
+  "leaflet_bounds": [
+    [
+      22.18819303891671,
+      111.69260768623366
+    ],
+    [
+      24.366815753308256,
+      114.53731150158058
+    ]
+  ],
+  "bounds_4326": {
+    "west": 111.69260768623366,
+    "south": 22.18819303891671,
+    "east": 114.53731150158058,
+    "north": 24.366815753308256
+  },
+  "data_statistics": {
+    "min": -0.6930790543556213,
+    "max": 0.7836388945579529
+  },
+  "color_stretch": {
+    "mode": "QGIS QML adjusted: wider green mid-range + slightly reduced brightness",
+    "vmin": -0.6254055500030518,
+    "vmax": 0.6060127019882202,
+    "qml_minimumValue": -0.6254056,
+    "qml_maximumValue": 0.6060127,
+    "item_count": 255,
+    "green_center_value": -0.08666006475687027,
+    "green_center_rgb": [
+      109,
+      254,
+      98
+    ],
+    "adjustment": {
+      "gamma_left": 0.78,
+      "gamma_right": 0.78,
+      "brightness_scale": 0.92
+    }
+  },
+  "tiles": {
+    "scheme": "XYZ",
+    "min_zoom": 7,
+    "max_native_zoom": 11,
+    "tile_size": 256,
+    "created_tiles": 246,
+    "valid_tiles_by_zoom": {
+      "7": 2,
+      "8": 6,
+      "9": 17,
+      "10": 52,
+      "11": 169
+    },
+    "candidate_tiles_by_zoom": {
+      "7": 2,
+      "8": 6,
+      "9": 20,
+      "10": 72,
+      "11": 238
+    }
+  },
+  "display": {
+    "default_opacity": 1.0,
+    "default_basemap": "CARTO Positron",
+    "color_style": "Derived from QGIS qml, with widened green mid-range"
+  }
+}
